@@ -9,3 +9,17 @@ Setting up a Xamarin Development Environment is straight-forward. You can choose
 
 [Follow the instructions found here](https://github.com/NashXam/nashxam.github.io/wiki/Development-Environment).
 
+##Join the NashXam team on GitHub
+####GitHub Account
+First, make sure that you have a GitHub account. You can use an existing account or you can [sign up for a new account, here](https://github.com/).
+
+####Request addition to the NashXam team
+The easiest way to request addition to the NashXam team is to open a new GitHub Issue with the title "**join the team**".
+
+1. From the project repository, open the [**Issues**](https://github.com/NashXam/nashville-historic-markers/issues) tab.
+2. From the Issues page, click the green **New Issue** button.
+3. Enter the Title "**join the team**" and optional Description.
+4. Click the green **Submit new issue** button to open the issue.
+
+A NashXam admin will add you to the team. You should receive an email to confirm your addition.
+
