@@ -1,15 +1,15 @@
 ##Project Kickoff / Installing Xamarin
 
-###Goals
+####Goals
 
-The goal here is to familiarize everyone with the project and get everyone set up with a Xamarin installation and Github account.
+The goal here is to familiarize everyone with the project and get everyone set up with a Xamarin installation and GitHub account.
 
-##Installing Xamarin
+###Installing Xamarin
 Setting up a Xamarin Development Environment is straight-forward. You can choose to do your mobile development on Mac OS X or Windows. 
 
-[Follow the instructions found here](https://github.com/NashXam/nashxam.github.io/wiki/Development-Environment).
+Follow the instructions found [here](https://github.com/NashXam/nashxam.github.io/wiki/Development-Environment).
 
-##Join the NashXam team on GitHub
+###Join the NashXam team on GitHub
 ####GitHub Account
 First, make sure that you have a GitHub account. You can use an existing account or you can [sign up for a new account, here](https://github.com/).
 
@@ -22,4 +22,3 @@ The easiest way to request addition to the NashXam team is to open a new GitHub 
 4. Click the green **Submit new issue** button to open the issue.
 
 A NashXam admin will add you to the team. You should receive an email to confirm your addition.
-
