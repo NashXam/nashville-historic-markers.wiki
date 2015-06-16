@@ -6,16 +6,9 @@ The goal here is to familiarize everyone with the project and get everyone set u
 
 ####Lesson Plan
 1. [Project Overview](https://github.com/NashXam/nashville-historic-markers)
-2. [Installing Xamarin](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#installing-xamarin)
-3. [Join Our Team on GitHub](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#join-our-team-on-github)
-4. [Share Your Progress](https://github.com/NashXam/nashxam.github.io/wiki/Contribute)
-
----
-
-##Installing Xamarin
-Setting up a Xamarin Development Environment is straight-forward. You can choose to do your mobile development on Mac OS X or Windows. 
-
-Follow the instructions found [here](https://github.com/NashXam/nashxam.github.io/wiki/Development-Environment).
+2. [Join Our Team on GitHub](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#join-our-team-on-github)
+3. [Share Your Progress](https://github.com/NashXam/nashxam.github.io/wiki/Contribute)
+4. [Installing Xamarin](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#installing-xamarin)
 
 ---
 
@@ -34,3 +27,10 @@ The easiest way to request addition to the NashXam team is to open a new GitHub 
 4. Click the green **Submit new issue** button to open the issue.
 
 A NashXam admin will add you to the "**the-gang**" team. You should receive an email to confirm your addition.
+
+---
+
+##Installing Xamarin
+Setting up a Xamarin Development Environment is straight-forward. You can choose to do your mobile development on Mac OS X or Windows. 
+
+Follow the instructions found [here](https://github.com/NashXam/nashxam.github.io/wiki/Development-Environment).
