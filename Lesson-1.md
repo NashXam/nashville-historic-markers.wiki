@@ -1,4 +1,4 @@
-##Lesson 1: Project Kickoff / Installing Xamarin
+##Project Kickoff / Installing Xamarin
 
 ###Goals
 
