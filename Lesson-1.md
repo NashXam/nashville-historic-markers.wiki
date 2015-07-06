@@ -6,9 +6,9 @@ The goal here is to familiarize everyone with the project and get everyone set u
 
 ####Lesson Plan
 1. [Project Overview](https://github.com/NashXam/nashville-historic-markers)
-2. [Join Our Team on GitHub](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#join-our-team-on-github)
-3. [Share Your Progress](https://github.com/NashXam/nashxam.github.io/wiki/Contribute)
-4. [Installing Xamarin](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#installing-xamarin)
+2. [Installing Xamarin](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#installing-xamarin)
+3. [Join Our Team on GitHub](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1#join-our-team-on-github)
+4. [Share Your Progress](https://github.com/NashXam/nashxam.github.io/wiki/Contribute)
 
 ---
 
