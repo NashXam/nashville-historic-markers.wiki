@@ -1,4 +1,4 @@
-#Lesson 2: File > New / Working with Lists
+#File > New / Working with Lists
 _**Note:** If you haven't had time to work through [Lesson 1](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1) (Installing Xamarin), please follow along with someone else in class for this lesson. The Xamarin download and installation process is lengthy._
 
 In this lesson, we'll start from the beginning with a **File > New** solution. We'll build a list of historical markers, test our app in an Emulator, and then start building on top of our list.
