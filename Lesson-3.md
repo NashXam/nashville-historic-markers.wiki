@@ -469,6 +469,6 @@ We haven't talked about data storage yet. _Trust me -- we will (maybe even next 
 
 If you observe carefully, after you tap a marker in the **Master** list, the Marker detail page appears and is empty for a brief moment. That's because the **MarkerActivity** is calling the **MarkerService** who then calls the API again to download the newest data before showing details.
 
-Without getting too sophisticated (i.e. - implementing a database, etc.), how might we improve this experience so that the markers are downloaded on app start, and the same records are re-used on the **MainActivity** and **MarkerActivity**?
+Without getting too sophisticated (i.e. - without implementing a database, etc.), how might we improve this experience so that the markers are downloaded on app start, and the same records are re-used on the **MainActivity** and **MarkerActivity**?
 
 Try some things at home, and let's talk about them next time!
