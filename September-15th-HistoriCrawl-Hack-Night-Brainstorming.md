@@ -7,7 +7,7 @@ Serialize the selected Marker to json, then pass in Intent.
 When we get the selected item from the ListView, it is returned as a Java object. The following post helped me around casting issue to turn that object back into a strongly typed Marker object [Cast Java Lang Object to CLR type](https://forums.xamarin.com/discussion/14863/cannot-cast-single-custom-listview-row-to-its-lists-type)
 
 * ####Cache Data In Json Format####
-In case the device does not have a connection, cache the data in simple json format to disk.
+In case the device does not have a connection, cache the data in simple json format to local storage.
  
 * ####Toolbar or Action Bar####
 Action Bar with Exit menu to begin with. Depending on Android target and AppCompat, maybe [Toolbar?] (https://blog.xamarin.com/android-tips-hello-toolbar-goodbye-action-bar/)
