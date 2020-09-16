@@ -1,11 +1,11 @@
-#File > New / Working with Lists
+# File > New / Working with Lists
 _**Note:** If you haven't had time to work through [Lesson 1](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1) (Installing Xamarin), please follow along with someone else in class for this lesson. The Xamarin download and installation process is lengthy._
 
 In this lesson, we'll start from the beginning with a **File > New** solution. We'll build a list of historical markers, test our app in an Emulator, and then start building on top of our list.
 
 In case we aren't able to complete everything outlined in the lesson, an instructor will post completed examples that will be available for download before the next lesson.
 
-##File > New
+## File > New
 Let's start at the beginning with a new mobile application.
 
 _Because **Android** provides the smallest barrier to entry to begin writing a mobile app, that's where we'll focus class efforts. If you would prefer to work with iOS, feel free to work in parallel, or wait for an instructor iOS version to appear shortly after class._
@@ -52,7 +52,7 @@ _Because **Android** provides the smallest barrier to entry to begin writing a m
 		}
       ```
       
-##Test the Emulator
+## Test the Emulator
 Before we get too far, let's make sure that our emulator works.
 
 1. Launch Xamarin Android Player (or equivalent)
@@ -67,7 +67,7 @@ Before we get too far, let's make sure that our emulator works.
 5. Tap the **> _(Play)_** button to deploy the application to the emulator
 
 
-##Create a Project for Portable/Shared Code (PCL)
+## Create a Project for Portable/Shared Code (PCL)
 One benefit of using the Xamarin platform is the ability to write cross-platform apps while achieving a high percentage of shared code. 
 
 One strategy for achieving a high percentage of shared code is to use a .NET _Portable Class Library (PCL)_ or _Shared Project_ for all shared code and business logic. For this project we'll focus on using a PCL, but feel free to experiment with all available options in your own project.
@@ -161,14 +161,14 @@ One strategy for achieving a high percentage of shared code is to use a .NET _Po
 		}
 		```
 
-##Add a Reference to the PCL
+## Add a Reference to the PCL
 1. In the _Solution Explorer_, right-click the **HistoriCrawl.Droid > References** folder. Tap **Edit References**.
 2. In the references window, tap the _Projects_ tab.
 3. Check the checkbox next to the **HistoriCrawl.Portable** project.
 4. Tap the **OK** button.
 
 
-##Create a List of Markers
+## Create a List of Markers
 1. Update the Android application's **Main** layout
    1. Open **HistoriCrawl.Droid > Resources > layout > Main.axml** in _Source_ view
    2. Replace with this code block:
@@ -209,14 +209,14 @@ One strategy for achieving a high percentage of shared code is to use a .NET _Po
 		```
 		\* _Resolve the **Marker** and **MarkerData** namespaces with `using HistoriCrawl.Portable;`_
 
-##Test what we have so far
+## Test what we have so far
 1. Launch Xamarin Android Player (or equivalent)
 2. Choose the opened emulator from the device dropdown list in Xamarin Studio
 3. Tap the **> _(Play)_** button to deploy the application to the emulator
 
 If everything is working so far, there should be a scrollable list of 25 Markers. Great!
 
-##Set up List Item Taps
+## Set up List Item Taps
 1. Subscribe to the List `ItemClick` event
 	1. Open **HistoriCrawl.Droid > MainActivity.cs**
 	2. Add the following to the end of the `OnCreate` method:
@@ -239,14 +239,14 @@ If everything is working so far, there should be a scrollable list of 25 Markers
 	}
 	```
 
-##Test List Item Tap
+## Test List Item Tap
 1. Launch Xamarin Android Player (or equivalent)
 2. Choose the opened emulator from the device dropdown list in Xamarin Studio
 3. Tap the **> _(Play)_** button to deploy the application to the emulator
 
 At this point, tapping on a list item should cause a popup box to display with the Marker title. Tap the **OK** button to close the popup.
 
-##Customize the List Adapter
+## Customize the List Adapter
 Showing the historical marker title is fine, but wouldn't it be better to show more?
 
 1. Create a List Item layout
@@ -382,7 +382,7 @@ Showing the historical marker title is fine, but wouldn't it be better to show m
 		markerList.Adapter = new MarkerAdapter(this, MarkerData.Markers);
 		```
 
-##Test the Custom Adapter
+## Test the Custom Adapter
 1. Launch Xamarin Android Player (or equivalent)
 2. Choose the opened emulator from the device dropdown list in Xamarin Studio
 3. Tap the **> _(Play)_** button to deploy the application to the emulator
