@@ -1,9 +1,9 @@
 ---
 
-#Storing and Retrieving Data
+# Storing and Retrieving Data
 
 ---
-####Housekeeping Notes:
+#### Housekeeping Notes:
 _If you haven't had time to work through [Lesson 1](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1) (Installing Xamarin), please follow along with someone else in class for this lesson. The Xamarin download and installation process can be lengthy._
 
 _Because **Android** provides the smallest barrier to entry to begin writing a mobile app with Xamarin, that's where we'll focus class efforts. If you would prefer to work with iOS, feel free to work in parallel, or wait for an instructor iOS version to appear shortly after class._
@@ -29,16 +29,16 @@ Rather than providing step-by-step instructions on building out the existing pro
 
 ---
 
-##Why we store data
+## Why we store data
 
 > _Placeholder for notes from class_
 
-##General approaches to storing data
+## General approaches to storing data
 
 > _Placeholder for notes from class_
 
 
-##The Strategy Pattern (or Provider Model)
+## The Strategy Pattern (or Provider Model)
 
 Without getting too dogmatic, these two ideas are similar. It's the idea that we have some logic/algorithm that we want to encapsulate for "easy" swapping later on - maybe at runtime or maybe swapping class implementations later on. 
 
@@ -67,7 +67,7 @@ We could very easily also satisfy the contract with a NoSql database like _Akava
 
 I'm using the Provider nomenclature because I feel like it is more descriptive in this case, but the code uses interfaces instead of abstract classes.
 
-##The Repository Pattern
+## The Repository Pattern
 
 I like how [this MSDN article](https://msdn.microsoft.com/en-us/library/ff649690.aspx) articulates the repository pattern.
 
@@ -108,17 +108,17 @@ Maybe something like this:
 
 ---
 
-##Dissecting the completed lesson
+## Dissecting the completed lesson
 
 Let's break down what changed in the app.
 
-####New components & packages
+#### New components & packages
 In order to store data in a SQLite database, we needed to pull in a library - whether via the Xamarin component store or via Nuget. I chose Nuget because there was a PCL version of the SQLite.Net ORM that also supported _async/await_.
 
 - added `SQLite.Net-PCL` via Nuget 
 - added `SQLite.Net.Async-PCL` via Nuget
 
-####SQLite
+#### SQLite
 [SQLite](https://www.sqlite.org/) is a lightweight, yet powerful SQL database that can run on a lot of platforms. Specifically, it is great for mobile data storage because of its efficiency and cross-platform nature.
 
 We want to continue our progress in trying to share as much code as possible in our PCL. A challenge that we have when using SQLite is that the implementation specifics are very platform specific. 
@@ -131,25 +131,25 @@ To work around that restriction, the `HistoriCrawl.PCL > Data > ISQLite` interfa
 
 > The Android implementation of `ISQLite` allows us to target Android-specific storage locations
 
-####SQLite Provider
+#### SQLite Provider
 As mentioned above while talking about the **Strategy Pattern**, we're using an approach to plug our SQLite database access into the app in such a way that we could replace the SQLite provider with any other provider later on.
 
 - **`IMarkerStorageProvider`** is an interface that outlines methods for storing Marker data 
 - **`SQLiteProvider`** is a SQLite implementation of `IMarkerStorageProvider` that uses a SQLite database as its backing store
 
-####Marker Repository
+#### Marker Repository
 As mentioned above while talking about the **Repository Pattern**, we're using an approach to access our `Marker` data in such a way that how and where we're storing that data is invisible to the consumer of the repository. 
 
 Among other things, this level of abstraction and encapsulation allows us to store and retrieve data without caring how it is implemented. This is great by itself, but is especially beneficial for unit testing.
 
 > **`MarkerRepository`** grants access to Marker data without knowing/caring about how the data is stored
 
-####SharedApp Helper
+#### SharedApp Helper
 In order to help us easily access the `MarkerRepository` and load new data from our Android application without having to provide explicit implementations, we've created a static helper class called **`SharedApp`** in the `HistoriCrawl.PCL` project. 
 
 There are a lot of ways to accomplish this type of thing, but a simple static class gets the job done simply.
 
-####Editing + Saving Marker Attributes
+#### Editing + Saving Marker Attributes
 One of the last changes that was made to the app can be found both in the `HistoriCrawl.Droid` project.
 
 **`MainActivity`**
@@ -173,7 +173,7 @@ One of the last changes that was made to the app can be found both in the `Histo
 
 ---
 
-##Try this at home
+## Try this at home
 As a class take-away, try building in functionality that allows you to edit a **Marker**, and associate an image with the record. Store the image locally so that anytime you review the marker, it will show up in the marker image placeholder area instead of the Xamarin logo. It'd be great if you could change the image again later.
 
 > Hints:
