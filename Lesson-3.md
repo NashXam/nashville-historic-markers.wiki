@@ -1,7 +1,7 @@
-#Lists Continued / REST-based Web Services
+# Lists Continued / REST-based Web Services
 
 ---
-####Housekeeping Notes:
+#### Housekeeping Notes:
 _If you haven't had time to work through [Lesson 1](https://github.com/NashXam/nashville-historic-markers/wiki/Lesson-1) (Installing Xamarin), please follow along with someone else in class for this lesson. The Xamarin download and installation process can be lengthy._
 
 _Because **Android** provides the smallest barrier to entry to begin writing a mobile app with Xamarin, that's where we'll focus class efforts. If you would prefer to work with iOS, feel free to work in parallel, or wait for an instructor iOS version to appear shortly after class._
@@ -15,7 +15,7 @@ In this lesson, we'll start where the last lesson left off with the list of hist
 
 In case we aren't able to complete everything outlined in the lesson, an instructor will post completed examples that will be available for download before the next lesson.
 
-##From Last Time
+## From Last Time
 Let's start where the last lesson left off. 
 
 Please **download** the [completed Lesson 2 project](https://github.com/NashXam/nashville-historic-markers/releases/tag/v0.2) or continue working with your own project from last time.
@@ -25,7 +25,7 @@ Please **download** the [completed Lesson 2 project](https://github.com/NashXam/
 3. Browse to the **HistoriCrawl.sln** solution. Tap the _Open_ button.
 
 
-##Test the Emulator
+## Test the Emulator
 Before we get too far, let's make sure that the emulator works, and review the working application.
 
 1. Launch Xamarin Android Player (or equivalent)
@@ -39,7 +39,7 @@ Make sure that the application launches and that you see a list of historical ma
 
 ---
 
-##Section 1: Master-Detail List Behavior
+## Section 1: Master-Detail List Behavior
 Simply put, **Master-Detail** is an interface design pattern for displaying a **Master** list of abbreviated information, then, providing a way to view **Detail** information for each item in the master list.
 
 The **Master** list of historic markers was created in the last lesson. From here, instead of displaying an alert box after tapping a historic marker, the app will navigate to a **Detail** page. This page will show more detailed information about the Historic Marker that was tapped.
@@ -200,7 +200,7 @@ The next challenge will be to navigate to the Marker detail page after tapping a
 		longitude.Text = marker.Longitude;
 	   ```
 
-##Test the Master-Detail List Behavior
+## Test the Master-Detail List Behavior
 1. Launch Xamarin Android Player (or equivalent)
 2. Choose the opened emulator from the device dropdown list in Xamarin Studio
 3. Tap the **> _(Play)_** button to deploy the application to the emulator
@@ -211,7 +211,7 @@ Tap the emulator hardware **Back** button to return to the list of markers.
 
 ---
 
-##Section 2: Consume a REST-based Web Service
+## Section 2: Consume a REST-based Web Service
 The topic of RESTful (REpresentational State Transfer) (as opposed to SOAP and/or WSDL) web services is pretty broad. We couldn't begin to scratch the surface of the topic here. 
 
 For the purposes of this lesson, a REST-based web service is a web service that very simply transmits data based on simple HTTP methods (verbs). [[1]](https://en.wikipedia.org/wiki/Representational_state_transfer)
@@ -221,7 +221,7 @@ In this portion of the lesson, we will create a REST client in our application t
 
 
 
-##Add References to Http.Net and Json.NET
+## Add References to Http.Net and Json.NET
 In order to share maximum amounts of code, it makes sense to put as much as possible in the **PCL**. One of the shortcomings of the PCL is that, depending on the PCL Profile that is chosen, some namespaces aren't readily available. In this case, we should put our REST client in the PCL, but `System.Http.Net` needs to be explicitly added via **NuGet** as a package. 
 
 1. In the _Solution Explorer_, right-click the **HistoriCrawl.Portable > Packages** folder. Tap **Add Packages...**.
@@ -238,7 +238,7 @@ Also, to make working with JSON easier, let's pull in the **Json.NET** package.
 
 
 
-##Create an HTTP Client
+## Create an HTTP Client
 In order for the application to communicate with the API in a RESTful way, we need to construct a REST client to handle communications. 
 
 
@@ -317,7 +317,7 @@ When `GetDataAsync()` is called on the RestClient, a new HttpClient is instantia
 If an error response is received, the RestClient simply returns an empty list of `Markers`. If the response is successful, we read the stream as JSON and use **Json.NET** to deserialize the JSON into a list of markers (`List<Marker>`). The resulting list is returned to the caller.
 
 
-##Update the Model
+## Update the Model
 **Json.NET** is neat in that it will automatically map JSON data points to the model that we specify. For example, when we ask to return a list of Markers, **Json.NET** tries to map JSON field names to our data type's properties. It does this by simply matching strings. However, on our **Marker** data type, we have specified the marker's text as `MarkerText` -- the API returns that value as `marker_text`. We need to help **Json.NET** do its mapping by updating the **Marker** model.
 
 1. Open **HistoriCrawl.Portable > Marker.cs**
@@ -348,7 +348,7 @@ If an error response is received, the RestClient simply returns an empty list of
 
 As you can see, we have added the `JsonProperty` attribute to the `MarkerText` property. We are telling **Json.NET** to map fields with the name like **"marker_text"** to our `MarkerText` property.
 
-##Get Data via a Marker Service
+## Get Data via a Marker Service
 Instead of having each page new up an instance of the `RestClient` in order to get data, we can pull that logic into a service for reuse. This way, the code for `GetData` is encapsulated. We can choose to get data from somewhere else in the future without having to change several spots in code. Again, for reusability, it makes most sense to place that service in the PCL.
 
 1. Create a **MarkerService**
@@ -406,7 +406,7 @@ Instead of having each page new up an instance of the `RestClient` in order to g
 		markerList.Adapter = new MarkerAdapter(this, markers);
 		```
 
-###Quick Test
+### Quick Test
 1. Launch Xamarin Android Player (or equivalent)
 2. Choose the opened emulator from the device dropdown list in Xamarin Studio
 3. Tap the **> _(Play)_** button to deploy the application to the emulator
@@ -453,7 +453,7 @@ The app will crash. Know why?
 		```
 		
 
-##Test the list using the Marker Service
+## Test the list using the Marker Service
 1. Launch Xamarin Android Player (or equivalent)
 2. Choose the opened emulator from the device dropdown list in Xamarin Studio
 3. Tap the **> _(Play)_** button to deploy the application to the emulator
@@ -463,7 +463,7 @@ Tapping any of the items in the **Master** list of markers should now successful
 Great job!
 
 
-##Bonus Round (Finish at home)
+## Bonus Round (Finish at home)
 
 We haven't talked about data storage yet. _Trust me -- we will (maybe even next time)._
 
